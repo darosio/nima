@@ -3385,7 +3385,7 @@ requires-dist = [
     { name = "scipy", specifier = ">=1.18.1" },
     { name = "seaborn", marker = "extra == 'docs'", specifier = ">=0.13.2" },
     { name = "selenium", marker = "extra == 'docs'", specifier = ">=4.54.0" },
-    { name = "sigfig", specifier = ">=1.4.0" },
+    { name = "sigfig", specifier = ">=1.4.1" },
     { name = "sphinx", marker = "extra == 'docs'", specifier = ">=9.2.0" },
     { name = "sphinx-autoapi", marker = "extra == 'docs'", specifier = ">=3.8.1" },
     { name = "sphinx-click", marker = "extra == 'docs'", specifier = ">=6.2.0" },
@@ -5062,11 +5062,11 @@ wheels = [
 
 [[package]]
 name = "sigfig"
-version = "1.4.0"
+version = "1.4.1"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/a0/c6/7e95274893ed7d3feebcac579118adf261cc8131c229894728a8a836f7cd/sigfig-1.4.0.tar.gz", hash = "sha256:ea818f83bffa2ee4d1dce7d4afcfddc03a9214b8aa952be4ad47b4996eba8e70", size = 15054, upload-time = "2026-09-18T22:14:54.202Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/84/87/d403cf7dff904c42d6ba39538a9a11e63186e6519810f06595f79e55f7ba/sigfig-1.4.1.tar.gz", hash = "sha256:073e5cb9d23c3504e022b337d8a018cffb34f2bf451a123de66c34df9d200d20", size = 15118, upload-time = "2026-12-04T14:48:59.451Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c0/93/fbe36f913998a5cca35faa4745a14da772d447b232e45537890aa239c9f5/sigfig-1.4.0-py3-none-any.whl", hash = "sha256:e83b34779a66b492067a2fff63532c810dc5e68184ae8d98b666fad4397d2823", size = 10859, upload-time = "2026-09-18T22:14:53.026Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/0e/d855bf0456897c366ed245bf13ce2286ce8ab9789aad49adf9f6e57c9319/sigfig-1.4.1-py3-none-any.whl", hash = "sha256:c780a262c16810c7492380fe5662531782dc9ac030fdeb39cb081628cdfe2787", size = 10861, upload-time = "2026-12-04T14:48:58.399Z" },
 ]
 
 [[package]]
