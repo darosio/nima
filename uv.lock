@@ -3,10 +3,10 @@ revision = 5
 requires-python = ">=3.13"
 resolution-markers = [
     "python_full_version >= '3.15' and sys_platform == 'win32'",
-    "python_full_version == '3.14.*' and sys_platform == 'win32'",
     "python_full_version >= '3.15' and sys_platform == 'emscripten'",
-    "python_full_version == '3.14.*' and sys_platform == 'emscripten'",
     "python_full_version >= '3.15' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.14.*' and sys_platform == 'win32'",
+    "python_full_version == '3.14.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.14.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
     "python_full_version < '3.14' and sys_platform == 'win32'",
     "python_full_version < '3.14' and sys_platform == 'emscripten'",
@@ -1721,7 +1721,7 @@ wheels = [
 
 [[package]]
 name = "impy-array"
-version = "2.5.3"
+version = "2.5.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "dask" },
@@ -1730,9 +1730,9 @@ dependencies = [
     { name = "scikit-image" },
     { name = "scipy" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/3f/26/d761920ec6ff5b9b3901311d8e877bfd168ea232941684b6261c670c48d7/impy_array-2.5.3.tar.gz", hash = "sha256:048e8df3cfb82dda3198ef6ed8a3dc6895c038cc2d9ac62c2258f148adb07ac1", size = 155739, upload-time = "2026-10-12T21:29:47.305Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ec/f0/a209bd98f24460b6879ddeaa42114a7f5fa8e09c0a4cd0c4eb8e79cadd54/impy_array-2.5.4.tar.gz", hash = "sha256:3bb85d212da69f202a69a66f9700460dd73b2e8d6b0abaf96a0dfd6317704d77", size = 155997, upload-time = "2026-12-13T10:50:00.311Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/b6/1ee682ea7ae918090e66679be9ab43ea9a649f7030758b19e8818fc921a2/impy_array-2.5.3-py3-none-any.whl", hash = "sha256:cadba4263709691c07f7a5f71255ef88c690b0a9810a2ec51748a41edaa013f4", size = 185129, upload-time = "2026-10-12T21:29:45.698Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/b4/8203e8c22ba2c98f35dc4e13f71025f29c7051a00ee24f3f0f3fef52de23/impy_array-2.5.4-py3-none-any.whl", hash = "sha256:0a1af02a8bfa7ddf97c84b8dd357ab2764c2c028dd4dd1da0dd3c1a96f6cf300", size = 185436, upload-time = "2026-12-13T10:49:59.179Z" },
 ]
 
 [[package]]
@@ -3363,7 +3363,7 @@ requires-dist = [
     { name = "dask-image", marker = "extra == 'docs'", specifier = ">=2026.5.0" },
     { name = "holoviews", marker = "extra == 'docs'", specifier = ">=1.23.2" },
     { name = "hvplot", marker = "extra == 'docs'", specifier = ">=0.13.0" },
-    { name = "impy-array", marker = "extra == 'docs'", specifier = ">=2.5.3" },
+    { name = "impy-array", marker = "extra == 'docs'", specifier = ">=2.5.4" },
     { name = "ipykernel", marker = "extra == 'docs'", specifier = ">=7.4.0" },
     { name = "jupyter", marker = "extra == 'docs'", specifier = ">=1.1.1" },
     { name = "matplotlib", specifier = ">=3.11.2" },
