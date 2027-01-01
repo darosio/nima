@@ -645,7 +645,7 @@ def calculate_bg_iteratively(
         ax1.set_ylabel("Frequency")
         ax2 = fig.add_subplot(132)
         ax2.set_title("Probplot")
-        stats.probplot(filtered_frame.astype(np.float64), plot=ax2, rvalue=True)  # type: ignore[call-overload]
+        stats.probplot(filtered_frame.astype(np.float64), plot=ax2, rvalue=True)
         ax3 = fig.add_subplot(133)
         masked = (frame * mask).clip(np.min(frame))
         img0 = ax3.imshow(masked)
